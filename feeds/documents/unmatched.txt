@@ -1,0 +1,3 @@
+Loan-ID: DEMO-999
+Document-Type: pay_stub
+Synthetic: true

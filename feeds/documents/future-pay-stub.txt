@@ -1,0 +1,5 @@
+Loan-ID: DEMO-004
+Document-Type: pay_stub
+Period-Start: 2026-11-11
+Period-End: 2026-12-10
+Synthetic: true
